@@ -6,7 +6,7 @@ Welcome to the ECE484IndividualProj wiki!
 3. [Testing](https://github.com/runaroundsam/ECE484IndividualProj/wiki#testing)
 4. [Game Display](https://github.com/radabacc/ECE484-GroupFinal/wiki#game-display)
 5. [Launcher](https://github.com/radabacc/ECE484-GroupFinal/wiki#launcher)
-6. [Video Demo](https://github.com/radabacc/ECE484-GroupFinal/wiki#video-demo)
+6. [Demo](https://github.com/runaroundsam/ECE484IndividualProj/wiki#demo)
 
 ## How it works
 
