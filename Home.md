@@ -9,3 +9,12 @@ Welcome to the ECE484IndividualProj wiki!
 6. [Video Demo](https://github.com/radabacc/ECE484-GroupFinal/wiki#video-demo)
 
 ## How it works
+
+
+## Components
+
+
+## Testing 
+
+
+## Demo 
