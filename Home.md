@@ -4,9 +4,7 @@ Welcome to the ECE484IndividualProj wiki!
 1. [How it works](https://github.com/runaroundsam/ECE484IndividualProj/wiki#price-of-components)
 2. [Components](https://github.com/runaroundsam/ECE484IndividualProj/wiki#components)
 3. [Testing](https://github.com/runaroundsam/ECE484IndividualProj/wiki#testing)
-4. [Game Display](https://github.com/radabacc/ECE484-GroupFinal/wiki#game-display)
-5. [Launcher](https://github.com/radabacc/ECE484-GroupFinal/wiki#launcher)
-6. [Demo](https://github.com/runaroundsam/ECE484IndividualProj/wiki#demo)
+4. [Demo](https://github.com/runaroundsam/ECE484IndividualProj/wiki#demo)
 
 ## How it works
 
