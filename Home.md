@@ -7,13 +7,13 @@ Welcome to the ECE484IndividualProj wiki!
 4. [Demo](https://github.com/runaroundsam/ECE484IndividualProj/wiki#demo)
 
 ## How it works
-The heart and soul of the launcher is the solenoid. This solenoid is controlled by the provided code on the main page. I used this [video](https://www.youtube.com/watch?v=RfrDtAEQ95c) as a reference for building this voltage controlled circuit. However, instead of using the 5v pin I used the Vin pin as the voltage source. This must be done in order to use a 12v solenoid because the USB can only provide 5v and it does so at the 5v pin. The Vin pin is supplied voltage from the barrel jack connector on the Arduino so I had to purchase a separate 12v DC adapter to power this project.
+The heart and soul of the launcher is the solenoid. This solenoid is controlled by the provided code on the main page. I used this [video](https://www.youtube.com/watch?v=RfrDtAEQ95c) as a reference for building this voltage controlled circuit. However, instead of using the 5v pin I used the Vin pin as the voltage source. This must be done in order to use a 12v solenoid because the USB can only provide 5v and it does so at the 5v pin. The Vin pin is supplied voltage from the barrel jack connector on the Arduino so I had to purchase a separate 12v DC adapter to power this project. I ended up covering the breadboard and Arduino that was mounted on the side with cardboard and decorating it with our beach theme and to tie it all together. 
 
 
 
 
 ## Components
-Like previously mentioned, the main component is of course the 12v 2A 20N solenoid.
+Like previously mentioned, the main component is of course the 12v 2A 20N solenoid. I used cardboard to create a place to keep the marble in place. 
 ![IMG_1516](https://github.com/runaroundsam/ECE484IndividualProj/assets/14362851/96f61f3c-70b5-4928-8823-f4fbf4f0f215)
 
 
