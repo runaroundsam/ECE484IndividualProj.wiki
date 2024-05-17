@@ -17,7 +17,7 @@ Like previously mentioned, the main component is of course the 12v 2A 20N soleno
 ![IMG_1516](https://github.com/runaroundsam/ECE484IndividualProj/assets/14362851/96f61f3c-70b5-4928-8823-f4fbf4f0f215)
 
 
-The reference video linked above has a parts list of the following: 1 Arduino, 1 Breadboard, 1 Solenoid (or 1 motor), 6 cables, 1 transistor IRF520, 1 diode 1N4007, 1 resistor of 330 ohm, 1 resistor of 2.2k ohm. I didn’t have a 2.2k ohm resistor so I used a 2k and two 100 ohms which worked the same. With this circuit, I added a push button to control when to activate the solenoid. 
+The reference video linked in the "How it works" section has a parts list of the following: 1 Arduino, 1 Breadboard, 1 Solenoid (or 1 motor), 6 cables, 1 transistor IRF520, 1 diode 1N4007, 1 resistor of 330 ohm, 1 resistor of 2.2k ohm. I didn’t have a 2.2k ohm resistor so I used a 2k and two 100 ohms which worked the same. With this circuit, I added a push button to control when to activate the solenoid. 
 
 ![IMG_1514](https://github.com/runaroundsam/ECE484IndividualProj/assets/14362851/19227121-55d9-4cd6-bf6e-336b2d822478)
 
