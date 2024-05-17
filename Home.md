@@ -13,7 +13,7 @@ The heart and soul of the launcher is the solenoid. This solenoid is controlled 
 
 
 ## Components
-Like previously mentioned, the main component is of course the 12v 2A 20N solenoid. I used cardboard to create a place to keep the marble in place. 
+Like previously mentioned, the main component is of course the 12v 2A 20N solenoid. I used cardboard to create a holder to keep the marble in place. 
 ![IMG_1516](https://github.com/runaroundsam/ECE484IndividualProj/assets/14362851/96f61f3c-70b5-4928-8823-f4fbf4f0f215)
 
 
